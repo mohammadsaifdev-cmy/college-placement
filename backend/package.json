@@ -1,0 +1,42 @@
+{
+  "name": "placemate-backend",
+  "version": "1.0.0",
+  "description": "PlaceMate Backend - College Placement and Recruitment Management System",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node src/tests/auth.test.js && node src/tests/studentProfile.test.js && node src/tests/recruiterCompany.test.js && node src/tests/jobManagement.test.js && node src/tests/eligibility.test.js && node src/tests/application.test.js && node src/tests/recruiterApplications.test.js && node src/tests/notificationsMessaging.test.js && node src/tests/adminAnalytics.test.js && node src/tests/e2eSecurityAudit.test.js",
+    "test:auth": "node src/tests/auth.test.js",
+    "test:profile": "node src/tests/studentProfile.test.js",
+    "test:company": "node src/tests/recruiterCompany.test.js",
+    "test:job": "node src/tests/jobManagement.test.js",
+    "test:eligibility": "node src/tests/eligibility.test.js",
+    "test:application": "node src/tests/application.test.js",
+    "test:recruiter-applications": "node src/tests/recruiterApplications.test.js",
+    "test:notifications-messaging": "node src/tests/notificationsMessaging.test.js",
+    "test:admin-analytics": "node src/tests/adminAnalytics.test.js",
+    "test:e2e": "node src/tests/e2eSecurityAudit.test.js",
+    "smoke-test": "node src/scripts/smokeTest.js",
+    "create-admin": "node src/scripts/createAdmin.js"
+  },
+  "keywords": [
+    "placemate",
+    "placement-management",
+    "express",
+    "mongoose"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.10.1"
+  }
+}
