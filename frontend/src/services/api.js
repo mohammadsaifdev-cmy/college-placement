@@ -6,7 +6,7 @@ const api = axios.create({
     'Content-Type': 'application/json',
   },
   withCredentials: true, // Sends and receives HttpOnly cookies
-  timeout: 10000,
+  timeout: 60000, // Allow time for cloud free-tier cold starts
 });
 
 /**

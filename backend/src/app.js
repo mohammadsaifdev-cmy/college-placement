@@ -15,6 +15,9 @@ import messageRoutes from './routes/messageRoutes.js';
 
 const app = express();
 
+// Trust first proxy (required for Render/Vercel/Nginx reverse proxies & express-rate-limit)
+app.set('trust proxy', 1);
+
 // Security Headers Middleware
 app.use((req, res, next) => {
   res.setHeader('X-Content-Type-Options', 'nosniff');
